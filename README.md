@@ -1,4 +1,4 @@
-# Mars Weather Analysis
+# mars-weather-analysis
 
 An educational Python project that fetches and analyzes NASA Curiosity rover
 weather observations from Gale Crater. It uses Requests to download the REMS
