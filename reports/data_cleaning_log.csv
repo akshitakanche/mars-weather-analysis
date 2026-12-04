@@ -1,0 +1,16 @@
+stage,field,rows_checked,count,details
+record_retention,all,4745,0,Input rows: 4745; output rows: 4745; no observation rows were removed.
+duplicate_check,sol,4745,0,Repeated sol rows were kept; no records were removed.
+numeric_conversion,sol,4745,0,Missing before: 0; missing markers: 0; non-numeric text: 0; missing after: 0.
+numeric_conversion,solar_longitude_deg,4745,0,Missing before: 0; missing markers: 0; non-numeric text: 0; missing after: 0.
+numeric_conversion,min_temp_c,4745,0,Missing before: 0; missing markers: 28; non-numeric text: 0; missing after: 28.
+numeric_conversion,max_temp_c,4745,0,Missing before: 0; missing markers: 28; non-numeric text: 0; missing after: 28.
+numeric_conversion,pressure_pa,4745,0,Missing before: 0; missing markers: 27; non-numeric text: 0; missing after: 27.
+date_conversion,terrestrial_date,4745,0,Unparseable or missing dates after conversion: 0.
+missing_value_summary,sol,4745,0,Missing values were retained; no values were imputed.
+missing_value_summary,terrestrial_date,4745,0,Missing values were retained; no values were imputed.
+missing_value_summary,solar_longitude_deg,4745,0,Missing values were retained; no values were imputed.
+missing_value_summary,season,4745,0,Missing values were retained; no values were imputed.
+missing_value_summary,min_temp_c,4745,28,Missing values were retained; no values were imputed.
+missing_value_summary,max_temp_c,4745,28,Missing values were retained; no values were imputed.
+missing_value_summary,pressure_pa,4745,27,Missing values were retained; no values were imputed.
